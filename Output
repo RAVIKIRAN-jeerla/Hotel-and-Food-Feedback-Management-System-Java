@@ -1,0 +1,18 @@
+---- Hotel Management System ----
+1. Fix the rate for items
+2. To know the rate of an item
+3. Give feedback
+4. View all feedback
+5. Exit
+Enter your choice: 1
+Enter the name of the item: juice
+Enter the rate for that item: 20
+Rate fixed for juice item.
+
+---- Hotel Management System ----
+1. Fix the rate for items
+2. To know the rate of an item
+3. Give feedback
+4. View all feedback
+5. Exit
+Enter your choice: 
